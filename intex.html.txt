@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <!-- スマホ対応で必須 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>麻雀の役一覧</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>麻雀の役一覧</h1>
+  <p>初心者向け・基本的な役の紹介</p>
+</header>
+
+<main>
+
+  <section class="yaku">
+    <h2>立直（リーチ）</h2>
+    <p>
+      手牌があと1枚で完成する状態（テンパイ）のときに宣言できる役。
+      門前（鳴いていない）であることが条件。
+    </p>
+  </section>
+
+  <section class="yaku">
+    <h2>断么九（タンヤオ）</h2>
+    <p>
+      1・9・字牌を含まず、2〜8の数牌のみで構成された手。
+      鳴いても成立する。
+    </p>
+  </section>
+
+  <section class="yaku">
+    <h2>平和（ピンフ）</h2>
+    <p>
+      すべて順子で構成され、役牌の雀頭を持たない門前の役。
+      待ち形にも条件がある。
+    </p>
+  </section>
+
+  <section class="yaku">
+    <h2>役牌（ヤクハイ）</h2>
+    <p>
+      白・發・中、または自風・場風を刻子（3枚）以上揃えることで成立。
+    </p>
+  </section>
+
+  <section class="yaku">
+    <h2>一盃口（イーペーコー）</h2>
+    <p>
+      同じ順子を2組持つ門前の役。
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 麻雀の役紹介サイト（HTML/CSSのみ）</p>
+</footer>
+
+</body>
+</html>
